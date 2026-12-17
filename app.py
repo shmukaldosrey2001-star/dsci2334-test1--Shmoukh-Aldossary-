@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 st.title("TechMart Sales Dashboard/Shmoukh-Aldossary")          # add your name here
 
-df = pd.read_csv("orders.csv")
+df = pd.read_csv("loans.csv")
 df["revenue"] = df["quantity"] * df["unit_price"]
 
 city = st.sidebar.selectbox("City", ["All", "Riyadh", "Jeddah", "Dammam"], index=0)
